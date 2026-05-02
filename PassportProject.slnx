@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PassportProject/PassportProject.vcxproj" Id="028a9559-c1d1-46fc-a0ef-36a6a2b912b7" />
+</Solution>
